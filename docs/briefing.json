@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T16:57:04.354035+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-03T21:05:02.627299+00:00",
+  "date": "2026-12-02",
   "regime": "STRONG_BULL",
   "regime_color": "#00ff88",
   "regime_emoji": "\ud83d\ude80",
-  "mm_score": 8.8,
-  "chop_score": 3,
-  "chop_regime": "TRENDING",
+  "mm_score": 8.5,
+  "chop_score": 4,
+  "chop_regime": "MIXED",
   "headline": "Broad participation. Quarter breadth expanding. Load up on the best setups.",
   "trading_action": "SCAN & BUY",
   "trading_action_detail": "Broad participation. Multiple timeframes aligned. Qullamaggie: 'If the market is going up, if stocks are going up, your job is to be long, okay?' Run your full scan tonight. Focus on leaders breaking out of tight bases.",
@@ -17,75 +17,75 @@
   "risk_pct": 75,
   "risk_level": "AGGRESSIVE",
   "key_signals": [
-    "Daily breadth: 411 up / 133 dn (ratio 3.07) \u2014 Strong buying pressure",
-    "5-day ratio: 2.20 \u2014 \u2705 Bullish | 3d trend: improving (+1.54)",
-    "Quarter breadth: 1097 stocks up 25%+ \u2014 Broad participation (3d: +364, expanding)",
-    "\u26a0\ufe0f  Down quarter breadth: 1412 stocks down 25%+ \u2014 Damage accumulating under the surface (3d chg: -172)",
-    "T2108: 41.2% \u2014 Healthy mid-zone | stable (+2.5 in 3d)",
-    "34/13 day trend: 1948.00 \u2014 Strong intermediate uptrend",
-    "5-day net breadth: +972 \u2014 Sustained buying pressure",
-    "\u3030\ufe0f  Chop signals: Moderate two-way action"
+    "Daily breadth: 310 up / 149 dn (ratio 2.07) \u2014 Strong buying pressure",
+    "5-day ratio: 2.40 \u2014 \u2705 Bullish | 3d trend: improving (+1.53)",
+    "Quarter breadth: 1183 stocks up 25%+ \u2014 Broad participation (3d: +305, expanding)",
+    "\u26a0\ufe0f  Down quarter breadth: 1372 stocks down 25%+ \u2014 Damage accumulating under the surface (3d chg: -118)",
+    "T2108: 42.3% \u2014 Healthy mid-zone | stable (-0.5 in 3d)",
+    "34/13 day trend: 1959.00 \u2014 Strong intermediate uptrend",
+    "5-day net breadth: +1004 \u2014 Sustained buying pressure",
+    "\u3030\ufe0f  Chop signals: Moderate two-way action | T2108 in mid-zone (42.3%)"
   ],
   "breakdown": [
     {
       "component": "Daily Breadth",
-      "label": "Very strong buying day",
-      "score": 3.0,
-      "value": "411 up / 133 dn (ratio 3.07)"
+      "label": "Strong buying day",
+      "score": 2.0,
+      "value": "310 up / 149 dn (ratio 2.07)"
     },
     {
       "component": "5-Day Ratio",
       "label": "Very strong 5d trend",
       "score": 2.0,
-      "value": "2.20"
+      "value": "2.40"
     },
     {
       "component": "5d Ratio Trend",
       "label": "5d ratio improving rapidly",
       "score": 0.5,
-      "value": "+1.54 (3d)"
+      "value": "+1.53 (3d)"
     },
     {
       "component": "Quarter Breadth",
       "label": "Very broad participation",
       "score": 2.0,
-      "value": "1097 stocks up 25%+ this quarter"
+      "value": "1183 stocks up 25%+ this quarter"
     },
     {
       "component": "Qtr Breadth Trend",
       "label": "Quarter breadth surging",
       "score": 1.5,
-      "value": "+364 (3d change)"
+      "value": "+305 (3d change)"
     },
     {
       "component": "Down Qtr Breadth",
       "label": "Extreme damage \u2014 defensive",
       "score": -1.5,
-      "value": "1412 stocks down 25%+ this quarter"
+      "value": "1372 stocks down 25%+ this quarter"
     },
     {
       "component": "T2108",
       "label": "Below average",
       "score": 0.0,
-      "value": "41.2%"
+      "value": "42.3%"
     },
     {
       "component": "34/13 Day Trend",
       "label": "Very strong intermediate trend \u2014 hold longs longer",
       "score": 1.5,
-      "value": "ratio 1948.00"
+      "value": "ratio 1959.00"
     },
     {
       "component": "Month Damage",
       "label": "Normal monthly damage",
       "score": 0.0,
-      "value": "184 stocks down 25%+ this month"
+      "value": "183 stocks down 25%+ this month"
     },
     {
       "component": "Euphoria (Up50M)",
       "label": "Normal speculative activity",
       "score": 0.0,
-      "value": "24 stocks up 50%+ this month"
+      "value": "27 stocks up 50%+ this month"
     },
     {
       "component": "QQQ vs 20MA",
@@ -95,8 +95,8 @@
     },
     {
       "component": "Streak",
-      "label": "Bull streak: 2 day(s)",
-      "score": 0.3
+      "label": "Bull streak: 3 days",
+      "score": 1.0
     }
   ],
   "action_items": [
@@ -108,7 +108,7 @@
   ],
   "watch_for": [
     "5-day ratio staying above 1.3 \u2014 confirmation of bull trend",
-    "Quarter breadth continuing to expand above 1097",
+    "Quarter breadth continuing to expand above 1183",
     "T2108 holding above 50% \u2014 healthy market temperature",
     "Down25PctQtr staying below 200 \u2014 no damage accumulating"
   ],
@@ -116,38 +116,38 @@
   "mental_anchor": "Process over outcome. Take your setups. Let the market do the work.",
   "mental_reset": "Before you open your scanner, take 60 seconds.\nClose your eyes. Breathe in slowly from your diaphragm \u2014 count to 4. Hold for 2. Exhale for 6.\nLet go of today's P&L. Let go of yesterday's loss. Let go of the trade you should have taken.\nYou are entering this session with a clear mind and a clear process.\nThe breadth is bullish. Your job is simple: find the best setups and execute.\nOpen your eyes. You are ready.",
   "trend_stage": "NEUTRAL",
-  "trend_stage_detail": "NEUTRAL TREND \u2014 Mixed signals. Freshness at 0.13, euphoria at 0.17, acceleration at 1.78. The market has not committed to a direction. Monthly momentum at 0.8x \u2014 barely positive. Damage ratio at 1.29 \u2014 significant bifurcation under the surface. Only trade the very best setups. Reduce size.",
+  "trend_stage_detail": "NEUTRAL TREND \u2014 Mixed signals. Freshness at 0.12, euphoria at 0.19, acceleration at 1.66. The market has not committed to a direction. Monthly momentum at 0.8x \u2014 barely positive. Damage ratio at 1.16 \u2014 significant bifurcation under the surface. Only trade the very best setups. Reduce size.",
   "scan_quality": "AVOID",
   "scan_quality_detail": "Monthly momentum at 0.8x \u2014 negative. More stocks going down than up monthly. Do NOT scan for new longs tonight. Cash is your best position. Qullamaggie: 'You can average 100-200% per year just trading the long side \u2014 but you have to be patient, wait for your spots.' This is not your spot.",
   "mm_raw": {
-    "up4": 411.0,
-    "dn4": 133.0,
-    "ratio5": 2.2,
-    "ratio10": 0.89,
-    "up25qtr": 1097.0,
-    "dn25qtr": 1412.0,
-    "up25month": 144.0,
-    "dn25month": 184.0,
-    "up50month": 24.0,
-    "dn50month": 38.0,
-    "up13_34": 1948.0,
+    "up4": 310.0,
+    "dn4": 149.0,
+    "ratio5": 2.4,
+    "ratio10": 1.01,
+    "up25qtr": 1183.0,
+    "dn25qtr": 1372.0,
+    "up25month": 141.0,
+    "dn25month": 183.0,
+    "up50month": 27.0,
+    "dn50month": 37.0,
+    "up13_34": 1959.0,
     "dn13_34": 0.0,
-    "t2108": 41.17,
-    "bull_streak": 2,
+    "t2108": 42.33,
+    "bull_streak": 3,
     "bear_streak": 0,
     "breadth_thrust": false,
-    "net_breadth": 278.0,
-    "net_breadth_5d": 972.0,
-    "two_way_action": 544.0,
-    "daily_ratio": 3.07,
-    "qtr_ratio": 0.78,
-    "ratio34_13": 1948.0,
-    "chop_score": 3,
-    "freshness_ratio": 0.131,
-    "euphoria_ratio": 0.167,
-    "acceleration_ratio": 1.776,
-    "monthly_momentum": 0.78,
-    "damage_ratio": 1.287,
+    "net_breadth": 161.0,
+    "net_breadth_5d": 1004.0,
+    "two_way_action": 459.0,
+    "daily_ratio": 2.07,
+    "qtr_ratio": 0.86,
+    "ratio34_13": 1959.0,
+    "chop_score": 4,
+    "freshness_ratio": 0.119,
+    "euphoria_ratio": 0.191,
+    "acceleration_ratio": 1.656,
+    "monthly_momentum": 0.77,
+    "damage_ratio": 1.16,
     "trend_stage": "NEUTRAL"
   }
 }
