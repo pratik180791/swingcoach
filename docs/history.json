@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-03",
+    "regime": "BULL",
+    "mm_score": 5.5,
+    "chop_score": 6,
+    "scan_tonight": true,
+    "risk_pct": 65,
+    "headline": "Good breadth environment. Be selective but don't miss the leaders.",
+    "up4": 298.0,
+    "dn4": 232.0,
+    "ratio5": 2.09,
+    "up25qtr": 1226.0,
+    "dn25qtr": 1374.0,
+    "t2108": 43.02,
+    "turnaround_signal": false
+  },
+  {
     "date": "2026-12-02",
     "regime": "STRONG_BULL",
     "mm_score": 8.5,
@@ -941,22 +957,6 @@
     "up25qtr": 1356.0,
     "dn25qtr": 1065.0,
     "t2108": 41.08,
-    "turnaround_signal": false
-  },
-  {
-    "date": "2026-09-03",
-    "regime": "NEUTRAL",
-    "mm_score": 1.2,
-    "chop_score": 6,
-    "scan_tonight": true,
-    "risk_pct": 35,
-    "headline": "Mixed signals. Only the highest-conviction setups. Reduce size.",
-    "up4": 251.0,
-    "dn4": 112.0,
-    "ratio5": 0.79,
-    "up25qtr": 1385.0,
-    "dn25qtr": 1094.0,
-    "t2108": 41.12,
     "turnaround_signal": false
   }
 ]
