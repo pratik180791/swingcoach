@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-10",
+    "regime": "STRONG_BEAR",
+    "mm_score": -7.3,
+    "chop_score": 2,
+    "scan_tonight": false,
+    "risk_pct": 0,
+    "headline": "Market in full distribution. 100% cash. No exceptions.",
+    "up4": 102.0,
+    "dn4": 657.0,
+    "ratio5": 0.5,
+    "up25qtr": 811.0,
+    "dn25qtr": 1564.0,
+    "t2108": 27.63,
+    "turnaround_signal": false
+  },
+  {
     "date": "2026-12-09",
     "regime": "BEAR",
     "mm_score": -0.3,
@@ -941,22 +957,6 @@
     "up25qtr": 1072.0,
     "dn25qtr": 1207.0,
     "t2108": 29.19,
-    "turnaround_signal": false
-  },
-  {
-    "date": "2026-09-11",
-    "regime": "BEAR",
-    "mm_score": -1.1,
-    "chop_score": 4,
-    "scan_tonight": false,
-    "risk_pct": 10,
-    "headline": "Breadth deteriorating. Protect capital. Cash is a position.",
-    "up4": 198.0,
-    "dn4": 128.0,
-    "ratio5": 0.73,
-    "up25qtr": 1133.0,
-    "dn25qtr": 1191.0,
-    "t2108": 30.59,
     "turnaround_signal": false
   }
 ]
