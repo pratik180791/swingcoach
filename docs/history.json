@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-14",
+    "regime": "STRONG_BEAR",
+    "mm_score": -6.6,
+    "chop_score": 2,
+    "scan_tonight": false,
+    "risk_pct": 0,
+    "headline": "Market in full distribution. 100% cash. No exceptions.",
+    "up4": 146.0,
+    "dn4": 266.0,
+    "ratio5": 0.59,
+    "up25qtr": 796.0,
+    "dn25qtr": 1619.0,
+    "t2108": 24.94,
+    "turnaround_signal": false
+  },
+  {
     "date": "2026-12-11",
     "regime": "STRONG_BEAR",
     "mm_score": -5.4,
@@ -941,22 +957,6 @@
     "up25qtr": 989.0,
     "dn25qtr": 1311.0,
     "t2108": 24.42,
-    "turnaround_signal": false
-  },
-  {
-    "date": "2026-09-15",
-    "regime": "STRONG_BEAR",
-    "mm_score": -4.6,
-    "chop_score": 2,
-    "scan_tonight": false,
-    "risk_pct": 0,
-    "headline": "Market in full distribution. 100% cash. No exceptions.",
-    "up4": 130.0,
-    "dn4": 304.0,
-    "ratio5": 0.57,
-    "up25qtr": 1034.0,
-    "dn25qtr": 1285.0,
-    "t2108": 27.25,
     "turnaround_signal": false
   }
 ]
