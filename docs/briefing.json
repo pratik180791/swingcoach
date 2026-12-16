@@ -1,91 +1,91 @@
 {
-  "generated_at": "2026-12-15T15:34:35.448609+00:00",
-  "date": "2026-12-14",
-  "regime": "STRONG_BEAR",
-  "regime_color": "#ff4444",
-  "regime_emoji": "\ud83d\uded1",
-  "mm_score": -6.6,
-  "chop_score": 2,
-  "chop_regime": "TRENDING",
-  "headline": "Market in full distribution. 100% cash. No exceptions.",
-  "trading_action": "100% CASH",
-  "trading_action_detail": "Full distribution. The breadth is broken across all timeframes. As a long-only trader, there is nothing to do here. Qullamaggie: 'Let the losers churn their accounts, let them blow up while you sit on your hands and study and build a foundation of future success.' Sit on your hands. Your job right now is to not lose money.",
+  "generated_at": "2026-12-16T09:34:03.556207+00:00",
+  "date": "2026-12-15",
+  "regime": "EXTREME_OVERSOLD",
+  "regime_color": "#ff8800",
+  "regime_emoji": "\u26a1",
+  "mm_score": -3.8,
+  "chop_score": 4,
+  "chop_regime": "MIXED",
+  "headline": "Capitulation zone. T2108 at 19%. Wait for stabilization signal.",
+  "trading_action": "WAIT FOR SIGNAL",
+  "trading_action_detail": "Extreme oversold conditions. T2108 below 20% with heavy selling. This is the capitulation zone. Qullamaggie: 'Success in markets is more about not doing a lot of dumb things. Avoiding the dumb stuff.' DO NOT buy yet. Wait for a stabilization day: Up4Pct > Down4Pct. When that day comes, be ready to act decisively. The bounce can be violent.",
   "scan_tonight": false,
   "scan_guidance": "\ud83d\uded1 NO SCAN TONIGHT\nThe breadth does not support new long-only swing trades.\nInstead, tonight:\n  \u2022 Review your open positions. Are your stops in the right place?\n  \u2022 Identify which positions to exit if breadth deteriorates further.\n  \u2022 Build your watchlist for when conditions improve.\n  \u2022 Read. Study. Prepare. The next bull phase will come.",
-  "turnaround_signal": false,
-  "turnaround_detail": "",
-  "risk_pct": 0,
-  "risk_level": "CASH",
+  "turnaround_signal": true,
+  "turnaround_detail": "POTENTIAL CAPITULATION BOTTOM: T2108 at 19% with 332 stocks down 4%+ today. This is the extreme oversold zone Pradeep watches for. Do NOT buy yet \u2014 wait for a stabilization day (Up4Pct > Down4Pct) to confirm the selling is exhausted. When that day comes, the bounce can be +3-5% in QQQ within a week.",
+  "risk_pct": 5,
+  "risk_level": "WAITING",
   "key_signals": [
-    "Daily breadth: 146 up / 266 dn (ratio 0.55) \u2014 Neutral",
-    "5-day ratio: 0.59 \u2014 \ud83d\uded1 Bearish | 3d trend: deteriorating (-0.18)",
-    "Quarter breadth: 796 stocks up 25%+ \u2014 Moderate participation (3d: -220, contracting)",
-    "\u26a0\ufe0f  Down quarter breadth: 1619 stocks down 25%+ \u2014 Damage accumulating under the surface (3d chg: +188)",
-    "T2108: 24.9% \u2014 Oversold | falling (-13.9 in 3d)",
-    "34/13 day trend: 1165.00 \u2014 Strong intermediate uptrend",
-    "5-day net breadth: -724 \u2014 Sustained selling pressure",
-    "\u3030\ufe0f  Chop signals: Moderate two-way action"
+    "Daily breadth: 181 up / 332 dn (ratio 0.54) \u2014 Neutral",
+    "5-day ratio: 0.57 \u2014 \ud83d\uded1 Bearish | 3d trend: stable (+0.07)",
+    "Quarter breadth: 765 stocks up 25%+ \u2014 Moderate participation (3d: -46, flat)",
+    "\u26a0\ufe0f  Down quarter breadth: 1674 stocks down 25%+ \u2014 Damage accumulating under the surface (3d chg: +110)",
+    "T2108: 19.2% \u2014 Extreme oversold | falling (-8.5 in 3d)",
+    "34/13 day trend: 1070.00 \u2014 Strong intermediate uptrend",
+    "5-day net breadth: -797 \u2014 Sustained selling pressure",
+    "\u3030\ufe0f  Chop signals: High two-way action (181 up / 332 dn)"
   ],
   "breakdown": [
     {
       "component": "Daily Breadth",
       "label": "Mild selling breadth",
       "score": -1.5,
-      "value": "146 up / 266 dn (ratio 0.55)"
+      "value": "181 up / 332 dn (ratio 0.54)"
     },
     {
       "component": "5-Day Ratio",
       "label": "Very bearish 5d trend",
       "score": -2.0,
-      "value": "0.59"
+      "value": "0.57"
     },
     {
       "component": "5d Ratio Trend",
-      "label": "5d ratio deteriorating",
-      "score": -0.3,
-      "value": "-0.18 (3d)"
+      "label": "5d ratio stable",
+      "score": 0.0,
+      "value": "+0.07 (3d)"
     },
     {
       "component": "Quarter Breadth",
       "label": "Good participation",
       "score": 1.0,
-      "value": "796 stocks up 25%+ this quarter"
+      "value": "765 stocks up 25%+ this quarter"
     },
     {
       "component": "Qtr Breadth Trend",
-      "label": "Quarter breadth collapsing",
-      "score": -1.5,
-      "value": "-220 (3d change)"
+      "label": "Quarter breadth flat",
+      "score": 0.0,
+      "value": "-46 (3d change)"
     },
     {
       "component": "Down Qtr Breadth",
       "label": "Extreme damage \u2014 defensive (accelerating)",
       "score": -2.0,
-      "value": "1619 stocks down 25%+ this quarter"
+      "value": "1674 stocks down 25%+ this quarter"
     },
     {
       "component": "T2108",
-      "label": "Oversold zone | T2108 falling",
-      "score": 0.2,
-      "value": "24.9%"
+      "label": "Extreme oversold \u2014 bounce potential | T2108 falling",
+      "score": 1.2,
+      "value": "19.2%"
     },
     {
       "component": "34/13 Day Trend",
       "label": "Very strong intermediate trend \u2014 hold longs longer",
       "score": 1.5,
-      "value": "ratio 1165.00"
+      "value": "ratio 1070.00"
     },
     {
       "component": "Month Damage",
       "label": "Normal monthly damage",
       "score": 0.0,
-      "value": "197 stocks down 25%+ this month"
+      "value": "153 stocks down 25%+ this month"
     },
     {
       "component": "Euphoria (Up50M)",
       "label": "Normal speculative activity",
       "score": 0.0,
-      "value": "19 stocks up 50%+ this month"
+      "value": "26 stocks up 50%+ this month"
     },
     {
       "component": "QQQ vs 20MA",
@@ -95,7 +95,7 @@
     },
     {
       "component": "Streak",
-      "label": "Bear streak: 6 days \u2014 avoid new longs",
+      "label": "Bear streak: 7 days \u2014 avoid new longs",
       "score": -1.5
     }
   ],
@@ -103,51 +103,50 @@
     "Review your open positions and tighten stops where needed",
     "Build your watchlist for when conditions improve",
     "Read the Watch For section \u2014 know what signal you're waiting for",
-    "Check the MM page tomorrow morning before the open",
-    "Consider reducing position sizes in any remaining longs"
+    "Check the MM page tomorrow morning before the open"
   ],
   "watch_for": [
-    "5-day ratio crossing above 1.0 for 2+ consecutive days = potential turn",
-    "T2108 dropping below 20% = capitulation zone, watch for bounce setup",
-    "Quarter breadth stabilizing (3d change near zero) = selling exhaustion",
-    "Down25PctQtr peaking and starting to decline = damage slowing"
+    "\u26a1 KEY SIGNAL: Up4Pct > Down4Pct on a day when T2108 < 25% = BUY SIGNAL",
+    "T2108 starting to rise from current 19% = selling exhaustion",
+    "5-day ratio crossing above 1.0 = early trend change",
+    "Quarter breadth stabilizing = broad selling is slowing"
   ],
-  "coach_note": "Full distribution. The breadth is broken across all timeframes. As a long-only trader, there is nothing to do here.\nQullamaggie: 'Let the losers churn their accounts, let them blow up while you sit on your hands and study and build a foundation of future success.'\nPradeep: 'The market will always come back. Your job is to be there with your capital intact when it does.'\nDjokovic's mindset: 'Every match is a new opportunity.' This bear phase will end. Be ready.",
-  "mental_anchor": "Djokovic's mindset: Every match is a new opportunity. This bear phase will end. Be ready.",
-  "mental_reset": "Breathe deeply. In \u2014 4. Hold \u2014 2. Out \u2014 6. Three times.\nThe market is in a strong bear phase. You are in cash. That is the correct position.\nDon't fight it. Don't try to be a hero. Don't look for bottoms.\nUse this time: study, read, improve your process, build your watchlist.\nThe next bull market will come. You will be ready.",
-  "trend_stage": "EXHAUSTION",
-  "trend_stage_detail": "EXHAUSTION \u2014 Trend is narrow and extended. Freshness ratio at 0.09 means almost no new stocks are joining the rally \u2014 only the same few leaders. Euphoria at 0.28 (19 stocks up 50%+ in one month) is a warning sign. This is the phase where Qullamaggie says 'the market is living on borrowed time.' Do NOT chase. Protect profits. Wait for a reset.",
+  "coach_note": "Extreme oversold. T2108 at 19%. 332 stocks down 4%+ today.\nThis is the capitulation zone. Pradeep watches for this carefully.\nThe rule: DO NOT buy into the capitulation. Wait for a stabilization day.\nWhen Up4Pct > Down4Pct on a day when T2108 is still below 25%, THAT is your entry signal.\nDjokovic: 'Breathe. Reset. Next point.' The next point is coming. Be patient.",
+  "mental_anchor": "Extreme oversold. Djokovic's rule: 'Every match is a new opportunity.' Wait for the stabilization signal. Then act decisively.",
+  "mental_reset": "Breathe. The market is at an extreme. That's actually an opportunity \u2014 but not yet.\nIn \u2014 4. Hold \u2014 2. Out \u2014 6.\nYour job right now is to WAIT. Not to act. To wait.\nThe signal will come: Up4Pct > Down4Pct with T2108 still below 25%.\nWhen it does, you will be ready. Calm. Focused. Decisive.",
+  "trend_stage": "NEUTRAL",
+  "trend_stage_detail": "NEUTRAL TREND \u2014 Mixed signals. Freshness at 0.11, euphoria at 0.31, acceleration at 1.40. The market has not committed to a direction. Monthly momentum at 0.5x \u2014 barely positive. Damage ratio at 2.19 \u2014 significant bifurcation under the surface. Only trade the very best setups. Reduce size.",
   "scan_quality": "AVOID",
-  "scan_quality_detail": "Monthly momentum at 0.4x \u2014 negative. More stocks going down than up monthly. Do NOT scan for new longs tonight. Cash is your best position. Qullamaggie: 'You can average 100-200% per year just trading the long side \u2014 but you have to be patient, wait for your spots.' This is not your spot.",
+  "scan_quality_detail": "Monthly momentum at 0.5x \u2014 negative. More stocks going down than up monthly. Do NOT scan for new longs tonight. Cash is your best position. Qullamaggie: 'You can average 100-200% per year just trading the long side \u2014 but you have to be patient, wait for your spots.' This is not your spot.",
   "mm_raw": {
-    "up4": 146.0,
-    "dn4": 266.0,
-    "ratio5": 0.59,
-    "ratio10": 0.75,
-    "up25qtr": 796.0,
-    "dn25qtr": 1619.0,
-    "up25month": 69.0,
-    "dn25month": 197.0,
-    "up50month": 19.0,
-    "dn50month": 47.0,
-    "up13_34": 1165.0,
+    "up4": 181.0,
+    "dn4": 332.0,
+    "ratio5": 0.57,
+    "ratio10": 0.64,
+    "up25qtr": 765.0,
+    "dn25qtr": 1674.0,
+    "up25month": 83.0,
+    "dn25month": 153.0,
+    "up50month": 26.0,
+    "dn50month": 43.0,
+    "up13_34": 1070.0,
     "dn13_34": 0.0,
-    "t2108": 24.94,
+    "t2108": 19.16,
     "bull_streak": 0,
-    "bear_streak": 6,
+    "bear_streak": 7,
     "breadth_thrust": false,
-    "net_breadth": -120.0,
-    "net_breadth_5d": -724.0,
-    "two_way_action": 412.0,
-    "daily_ratio": 0.55,
-    "qtr_ratio": 0.49,
-    "ratio34_13": 1165.0,
-    "chop_score": 2,
-    "freshness_ratio": 0.087,
-    "euphoria_ratio": 0.275,
-    "acceleration_ratio": 1.464,
-    "monthly_momentum": 0.35,
-    "damage_ratio": 2.034,
-    "trend_stage": "EXHAUSTION"
+    "net_breadth": -151.0,
+    "net_breadth_5d": -797.0,
+    "two_way_action": 513.0,
+    "daily_ratio": 0.54,
+    "qtr_ratio": 0.46,
+    "ratio34_13": 1070.0,
+    "chop_score": 4,
+    "freshness_ratio": 0.108,
+    "euphoria_ratio": 0.313,
+    "acceleration_ratio": 1.399,
+    "monthly_momentum": 0.54,
+    "damage_ratio": 2.188,
+    "trend_stage": "NEUTRAL"
   }
 }
