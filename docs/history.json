@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "regime": "STRONG_BULL",
+    "mm_score": 8.6,
+    "chop_score": 3,
+    "scan_tonight": true,
+    "risk_pct": 75,
+    "headline": "Broad participation. Quarter breadth expanding. Load up on the best setups.",
+    "up4": 514.0,
+    "dn4": 227.0,
+    "ratio5": 1.69,
+    "up25qtr": 1073.0,
+    "dn25qtr": 1443.0,
+    "t2108": 29.86,
+    "turnaround_signal": true
+  },
+  {
     "date": "2026-12-17",
     "regime": "BREADTH_THRUST",
     "mm_score": 9.6,
@@ -942,21 +958,5 @@
     "dn25qtr": 1131.0,
     "t2108": 23.92,
     "turnaround_signal": true
-  },
-  {
-    "date": "2026-09-21",
-    "regime": "BULL",
-    "mm_score": 6.6,
-    "chop_score": 5,
-    "scan_tonight": true,
-    "risk_pct": 65,
-    "headline": "Good breadth environment. Be selective but don't miss the leaders.",
-    "up4": 144.0,
-    "dn4": 78.0,
-    "ratio5": 1.12,
-    "up25qtr": 1066.0,
-    "dn25qtr": 1190.0,
-    "t2108": 22.81,
-    "turnaround_signal": false
   }
 ]
