@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-23",
+    "regime": "BULL",
+    "mm_score": 7.3,
+    "chop_score": 6,
+    "scan_tonight": true,
+    "risk_pct": 65,
+    "headline": "Good breadth environment. Be selective but don't miss the leaders.",
+    "up4": 197.0,
+    "dn4": 146.0,
+    "ratio5": 2.19,
+    "up25qtr": 1098.0,
+    "dn25qtr": 1428.0,
+    "t2108": 36.28,
+    "turnaround_signal": false
+  },
+  {
     "date": "2026-12-22",
     "regime": "BULL",
     "mm_score": 5.6,
@@ -941,22 +957,6 @@
     "up25qtr": 950.0,
     "dn25qtr": 1286.0,
     "t2108": 19.89,
-    "turnaround_signal": false
-  },
-  {
-    "date": "2026-09-24",
-    "regime": "BEAR",
-    "mm_score": -2.4,
-    "chop_score": 6,
-    "scan_tonight": false,
-    "risk_pct": 10,
-    "headline": "Breadth deteriorating. Protect capital. Cash is a position.",
-    "up4": 150.0,
-    "dn4": 234.0,
-    "ratio5": 0.88,
-    "up25qtr": 976.0,
-    "dn25qtr": 1286.0,
-    "t2108": 19.95,
     "turnaround_signal": false
   }
 ]
