@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-24",
+    "regime": "STRONG_BULL",
+    "mm_score": 8.6,
+    "chop_score": 3,
+    "scan_tonight": true,
+    "risk_pct": 75,
+    "headline": "Broad participation. Quarter breadth expanding. Load up on the best setups.",
+    "up4": 130.0,
+    "dn4": 42.0,
+    "ratio5": 1.45,
+    "up25qtr": 1148.0,
+    "dn25qtr": 1379.0,
+    "t2108": 39.5,
+    "turnaround_signal": false
+  },
+  {
     "date": "2026-12-23",
     "regime": "BULL",
     "mm_score": 7.3,
@@ -941,22 +957,6 @@
     "up25qtr": 867.0,
     "dn25qtr": 1336.0,
     "t2108": 17.58,
-    "turnaround_signal": false
-  },
-  {
-    "date": "2026-09-25",
-    "regime": "BEAR",
-    "mm_score": -2.3,
-    "chop_score": 7,
-    "scan_tonight": false,
-    "risk_pct": 10,
-    "headline": "Breadth deteriorating. Protect capital. Cash is a position.",
-    "up4": 144.0,
-    "dn4": 125.0,
-    "ratio5": 0.87,
-    "up25qtr": 950.0,
-    "dn25qtr": 1286.0,
-    "t2108": 19.89,
     "turnaround_signal": false
   }
 ]
