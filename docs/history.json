@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-29",
+    "regime": "CHOPPY",
+    "mm_score": 0.7,
+    "chop_score": 11,
+    "scan_tonight": false,
+    "risk_pct": 20,
+    "headline": "Whipsaw environment. The best trade tonight may be no trade.",
+    "up4": 159.0,
+    "dn4": 174.0,
+    "ratio5": 0.91,
+    "up25qtr": 1078.0,
+    "dn25qtr": 1422.0,
+    "t2108": 37.98,
+    "turnaround_signal": false
+  },
+  {
     "date": "2026-12-28",
     "regime": "BEAR",
     "mm_score": -0.5,
@@ -941,22 +957,6 @@
     "up25qtr": 840.0,
     "dn25qtr": 1360.0,
     "t2108": 16.1,
-    "turnaround_signal": false
-  },
-  {
-    "date": "2026-09-29",
-    "regime": "BEAR",
-    "mm_score": -2.3,
-    "chop_score": 5,
-    "scan_tonight": false,
-    "risk_pct": 10,
-    "headline": "Breadth deteriorating. Protect capital. Cash is a position.",
-    "up4": 164.0,
-    "dn4": 151.0,
-    "ratio5": 0.58,
-    "up25qtr": 855.0,
-    "dn25qtr": 1348.0,
-    "t2108": 17.77,
     "turnaround_signal": false
   }
 ]
